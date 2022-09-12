@@ -1,1 +1,1 @@
-- (Monero & Ledger)[Moreno Ledger]
+- [Monero & Ledger](MoneroLedger)
